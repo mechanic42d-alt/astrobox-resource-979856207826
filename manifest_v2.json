@@ -1,0 +1,49 @@
+{
+  "downloads" : {
+    "xmb10" : {
+      "file_name" : "downloads/band10.bin",
+      "version" : "1.0.0",
+      "versionCode" : 65536
+    },
+    "xmb10nfc" : {
+      "file_name" : "downloads/band10.bin",
+      "version" : "1.0.0",
+      "versionCode" : 65536
+    },
+    "xmb11" : {
+      "file_name" : "downloads/band11.bin",
+      "version" : "1.0.0",
+      "versionCode" : 65536
+    },
+    "xmb11nfc" : {
+      "file_name" : "downloads/band11.bin",
+      "version" : "1.0.0",
+      "versionCode" : 65536
+    }
+  },
+  "ext" : {
+    "enableAstroBoxCreatorFeatures" : true
+  },
+  "item" : {
+    "author" : [
+      {
+        "bindABAccount" : true,
+        "name" : "914173667"
+      }
+    ],
+    "cover" : "media/cover.jpg",
+    "description" : "四个彩色数字伸出小手抱在一起，头顶的爱心轻轻跳动。\n\n上排显示小时，下排显示分钟，时制跟随系统。亮屏时，底部显示月日，顶部爱心轻轻跳动。息屏以彩色轮廓显示时分。",
+    "icon" : "media/icon.png",
+    "id" : "979856207826",
+    "name" : "抱抱时间",
+    "preview" : [
+      "media/1.jpg",
+      "media/2.jpg",
+      "media/3.jpg"
+    ],
+    "restype" : "watchface"
+  },
+  "links" : [
+
+  ]
+}
